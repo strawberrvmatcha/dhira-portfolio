@@ -24,21 +24,26 @@
         <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body id="top">
 
+    <!-- Animated Night Sky -->
+    <div class="night-sky" id="night-sky"
+        aria-hidden="true">
+    </div>
 
 <header class="header">
 
-    <a href="index.html" class="logo">Dhira</a>
+    <a href="#top" class="logo">Dhira</a>
 
     <nav class="navbar" aria-label="Main navigation">
 
         
-    <a href="index.html" class="home-btn"
-            aria-label="Home">
+    <a href="#top" class="home-btn" aria-label="Home">
+
     <img src="assets/images/profile.jpg"
-            alt="Nadhirah Azian"
-            class="nav-profile">
+         alt="Nadhirah Azian"
+         class="nav-profile">
+
     </a>
 
 
@@ -52,14 +57,56 @@
     </nav>
 
     
-    <button class="theme-btn" id="theme-toggle"
-        type="button" aria-label="Toggle dark mode">
+    
+<!-- Celestial Theme Toggle -->
 
-    <img src="assets/icons/lamp-on.jpg"
-         alt=""
-         id="lamp-icon">
+<button class="theme-btn"
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        aria-pressed="false">
 
-    </button>
+    <!-- Sun Icon -->
+
+    <svg class="sun-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <circle cx="30" cy="30" r="12"/>
+
+        <g class="sun-rays">
+            <path d="M30 5V12"/>
+            <path d="M30 48V55"/>
+            <path d="M5 30H12"/>
+            <path d="M48 30H55"/>
+            <path d="M12 12L17 17"/>
+            <path d="M43 43L48 48"/>
+            <path d="M12 48L17 43"/>
+            <path d="M43 17L48 12"/>
+        </g>
+
+    </svg>
+
+    <!-- Moon Icon -->
+
+    <svg class="moon-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <path d="M35 8
+                 A22 22 0 1 0 52 40
+                 A24 24 0 0 1 35 8Z"/>
+
+        <path d="M46 7
+                 Q47 14 54 15
+                 Q47 16 46 23
+                 Q45 16 38 15
+                 Q45 14 46 7Z"/>
+
+    </svg>
+
+</button>
+
 
 
 </header>
@@ -184,7 +231,7 @@
 <!-- Hero Buttons -->
 <div class="hero-buttons">
 
-    <a href="projects.html" class="hero-btn">
+    <a href="#selected-works" class="hero-btn">
         See my works
     </a>
 
@@ -211,6 +258,397 @@
 
     </section>
 
+
+<!-- =========================
+     SELECTED WORKS SECTION
+========================= -->
+
+<section class="selected-works" id="selected-works">
+
+    <h2 class="section-title">Selected Works</h2>
+
+    <p class="section-description">
+        Explore my projects and development journey.
+    </p>
+
+    <!-- Decorative Divider -->
+
+    <div class="hero-divider">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+    
+<!-- Coverflow Project Carousel -->
+
+<div class="coverflow-carousel"
+     aria-label="Featured projects">
+
+    <!-- Previous Button -->
+
+    <button class="carousel-arrow prev-arrow"
+            id="prev-project"
+            type="button"
+            aria-label="Previous project">
+
+        <i class="fa-solid fa-chevron-left"></i>
+
+    </button>
+
+
+    <!-- Project Container -->
+
+    <div class="project-container"
+         id="project-carousel">
+
+        <!-- Project 1 -->
+
+        <article class="project-folder">
+
+            <div class="project-preview">
+                <img src="assets/images/projects/meowhaven.jpg"
+                    alt="MeowHaven Project">
+            </div>
+            <h3>MeowHaven</h3>
+
+            <p>Cat Adoption System</p>
+
+            <div class="project-tags">
+                <span>Flutter</span>
+                <span>Mobile App</span>
+            </div>
+
+        </article>
+
+
+        <!-- Project 2 -->
+
+        <article class="project-folder">
+
+            <div class="project-preview">
+                <img src="assets/images/projects/thriftuni-website.jpg"
+                alt="ThriftUni Marketplace Project">
+            </div>
+
+            <h3>ThriftUni Marketplace</h3>
+
+            <p>Student Marketplace Application</p>
+
+            <div class="project-tags">
+                <span>Marketplace</span>
+                <span>Mobile App</span>
+            </div>
+
+        </article>
+
+
+        <!-- Project 3 - Temporary Placeholder -->
+
+        <article class="project-folder">
+
+            <div class="project-preview">
+                <span>Project Preview</span>
+            </div>
+
+            <h3>Upcoming Project</h3>
+
+            <p>More projects coming soon</p>
+
+            <div class="project-tags">
+                <span>Development</span>
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- Next Button -->
+
+    <button class="carousel-arrow next-arrow"
+            id="next-project"
+            type="button"
+            aria-label="Next project">
+
+        <i class="fa-solid fa-chevron-right"></i>
+
+    </button>
+
+</div>
+
+
+<!-- Carousel Pagination -->
+
+<div class="carousel-dots"
+     id="carousel-dots">
+</div>
+
+
+    <!-- See All Projects -->
+
+    <a href="projects.html" class="all-projects-btn">
+        See all projects →
+    </a>
+
+</section>
+
+
+<!-- =========================
+     MY JOURNEY SECTION
+========================= -->
+
+<section class="my-journey" id="my-journey">
+
+    <h2 class="section-title">My Journey</h2>
+
+    <p class="section-description">
+        Little steps, meaningful experiences.
+    </p>
+
+    <!-- Decorative Divider -->
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+
+    <!-- Education Timeline -->
+
+    <div class="journey-timeline">
+
+
+        <!-- Journey 1: Secondary School -->
+
+        <article class="journey-item">
+
+            <div class="journey-image">
+                <img src="assets/images/journey/school.jpg"
+                     alt="My secondary school journey"
+                     loading="lazy">
+            </div>
+
+            <div class="timeline-marker"
+                 aria-hidden="true">
+                ✦
+            </div>
+
+            <div class="journey-content">
+
+                <span class="journey-year">
+                    School Years
+                </span>
+
+                <h3>Where It All Began</h3>
+
+                <h4>Secondary School</h4>
+
+                <p>
+                    This was where I built my academic
+                    foundation, discovered my interests
+                    and developed confidence through
+                    new experiences.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Journey 2: Pre-University -->
+
+        <article class="journey-item">
+
+            <div class="journey-image">
+                <img src="assets/images/journey/pre-university.jpg"
+                     alt="My pre-university journey"
+                     loading="lazy">
+            </div>
+
+            <div class="timeline-marker"
+                 aria-hidden="true">
+                ✦
+            </div>
+
+            <div class="journey-content">
+
+                <span class="journey-year">
+                    Pre-University
+                </span>
+
+                <h3>A New Chapter</h3>
+
+                <h4>Pre-University Studies</h4>
+
+                <p>
+                    I learned to become more independent,
+                    improve my critical thinking and
+                    prepare myself for university life.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- Journey 3: University -->
+
+        <article class="journey-item">
+
+            <div class="journey-image">
+                <img src="assets/images/journey/university.jpg"
+                     alt="My university journey at UniSZA"
+                     loading="lazy">
+            </div>
+
+            <div class="timeline-marker"
+                 aria-hidden="true">
+                ✦
+            </div>
+
+            <div class="journey-content">
+
+                <span class="journey-year">
+                    2024 - 2028 (Expected)
+                </span>
+
+                <h3>My University Journey</h3>
+
+                <h4>Universiti Sultan Zainal Abidin</h4>
+
+                <p>
+                    Currently pursuing a Bachelor of
+                    Computer Science (Software Development).
+                    I am developing my skills in programming,
+                    databases, system analysis and software
+                    development through academic projects
+                    and teamwork.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- More About Me -->
+
+    <a href="about.html" class="all-projects-btn">
+        More about me →
+    </a>
+
+</section>
+
+<!-- =========================
+     FOOTER SECTION
+========================= -->
+
+<footer class="footer">
+
+    <!-- Decorative Divider -->
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <div class="footer-content">
+
+        <span class="footer-label">
+            LET'S CONNECT
+        </span>
+
+        <h2 class="footer-title">
+            Let's Build Something Together!
+        </h2>
+
+        <p class="footer-description">
+            I'm always open to new ideas, exciting projects, and opportunities to learn and grow. Let's connect!
+        </p>
+
+
+        <!-- Footer Buttons -->
+
+        <div class="footer-buttons">
+
+            <a href="mailto:nurhafilahnadhirah@gmail.com"
+               class="footer-btn email-btn">
+
+                <i class="fa-regular fa-envelope"></i>
+                Email me
+
+            </a>
+
+            <a href="assets/documents/nadhirah-resume.pdf"
+               class="footer-btn resume-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View my resume
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- Social Media Icons -->
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/nadhirahazian/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/strawberrvmatcha"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://youtube.com/@nvdhrh"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="https://www.instagram.com/nadhirahazian"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Copyright -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Nadhirah Azian. All rights reserved.
+        </p>
+
+        <p>
+            Designed &amp; developed by Dhira ♡
+        </p>
+
+    </div>
+
+</footer>
+
 </main>
 
 
@@ -218,3 +656,4 @@
 
 </body>
 </html>
+
