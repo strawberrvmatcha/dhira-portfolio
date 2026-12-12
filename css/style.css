@@ -35,9 +35,13 @@ body {
 /* Logo */
 
 .logo {
-    font-size: 28px;
+    font-family: 'Pinyon Script', cursive;
+    font-size: 45px;
+    font-weight: 400;
     color: #781E32;
     text-decoration: none;
+
+    -webkit-text-stroke: 1px #781E32;
 }
 
 /* Navigation bar */
@@ -129,5 +133,393 @@ body {
 
 .theme-btn:active img {
     transform: scale(0.95);
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+
+.hero {
+    min-height: calc(100svh - 120px);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 5% 40px;
+    position: relative;
+}
+
+.hero-content {
+    flex: 1.6;
+    min-width: 0;
+    text-align: center;
+}
+
+
+
+.hero-name {
+    font-family: 'Pinyon Script', cursive;
+    font-size: clamp(35px, 8vw, 100px);
+    font-weight: 400;
+    color: #781E32;
+    line-height: 1.2;
+
+    -webkit-text-stroke: 1.5px #781E32;
+
+    text-shadow:
+        -2px -2px 0 #FFF5E8,
+         2px -2px 0 #FFF5E8,
+        -2px  2px 0 #FFF5E8,
+         3.5px 3.5px 0 #FFF5E8;
+
+    white-space: nowrap;
+    margin-bottom: 0;
+}
+
+
+
+
+.hero-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(40px, 4vw, 100px);
+    font-weight: 700;
+    color: #F23871;
+    line-height: 1.1;
+    margin-top: 0;
+    margin-bottom: -0px;
+    transform: translateX(-125px);
+}
+
+
+
+
+.hero-description {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFF5E8;
+    margin-top: 12px;
+
+    text-shadow:
+        0 0 2px #FFB5CE,
+        0 0 4px #FFB5CE,
+        0 0 10px #FFB5CE;
+}
+
+
+/* =========================
+   DECORATIVE DIVIDER
+========================= */
+
+.hero-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 550px;
+    margin: 15px auto;
+}
+
+.divider-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #781E32
+    );
+}
+
+.divider-line:last-child {
+    background: linear-gradient(
+        to left,
+        transparent,
+        #781E32
+    );
+}
+
+.divider-symbol {
+    font-size: 28px;
+    color: #781E32;
+    line-height: 1;
+}
+
+
+/* =========================
+   SOCIAL MEDIA ICONS
+========================= */
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    margin: 15px 0;
+}
+
+.social-icons a {
+    color: #781E32;
+    font-size: 42px;
+    text-decoration: none;
+    transition: transform 0.3s ease,
+                color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #F23871;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+
+    color: #781E32;
+    background-color: #FFB5CE;
+
+    text-decoration: none;
+    padding: 10px 30px;
+
+    border: 1px solid #781E32;
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #781E32;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.hero-btn:active {
+    transform: scale(0.95);
+}
+
+
+
+/* =========================
+   HERO PROFILE IMAGE
+========================= */
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-frame {
+    width: 360px;
+    max-width: 100%;
+    aspect-ratio: 360 / 410;
+    
+    border-radius: 60px;
+    overflow: hidden;
+    border: 5px solid #FFF5E8;
+    background-color: #FFB5CE;
+
+    box-shadow: 0 12px 25px rgba(120, 30, 50, 0.2);
+
+    animation: floating 5s ease-in-out infinite;
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+/* =========================
+   FLOATING ANIMATION
+========================= */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0) rotate(4deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(4deg);
+    }
+}
+
+
+/* =========================
+   MOBILE LAYOUT
+========================= */
+
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 5%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-name {
+        font-size: clamp(30px, 8vw, 75px);
+        white-space: normal;
+    }
+
+    .hero-title {
+        font-size: clamp(40px, 9vw, 75px);
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .profile-frame {
+        max-width: 300px;
+    }
+
+    .social-icons {
+        gap: 25px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+}
+
+
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .profile-frame {
+        animation: none;
+        transform: rotate(4deg);
+    }
+}
+
+
+/* =========================
+   FLOATING DECORATIONS
+========================= */
+
+.decoration-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.decoration {
+    position: absolute;
+
+    color: #FFF5E8;
+    fill: #FFF5E8;
+
+    filter:
+        drop-shadow(0 0 8px #FF69B4)
+        drop-shadow(0 0 50px #F23871);
+
+    animation: decorationFloat 6s ease-in-out infinite;
+}
+
+/* First Butterfly */
+
+.butterfly-1 {
+    width: 75px;
+    top: 14%;
+    left: 53%;
+    --rotation: -25deg;
+}
+
+/* Second Butterfly */
+
+.butterfly-2 {
+    width: 85px;
+    bottom: 8%;
+    left: 55%;
+    --rotation: 20deg;
+    animation-delay: -3s;
+}
+
+/* Sparkles */
+
+.sparkle-1 {
+    font-size: 65px;
+    top: 5%;
+    right: 15%;
+    --rotation: 10deg;
+    animation-delay: -2s;
+}
+
+.sparkle-2 {
+    font-size: 35px;
+    bottom: 20%;
+    right: 5%;
+    --rotation: 0deg;
+    animation-delay: -4s;
+}
+
+.sparkle-3 {
+    font-size: 25px;
+    top: 25%;
+    left: 8%;
+    --rotation: 0deg;
+    animation-delay: -1s;
+}
+
+/* Floating Animation */
+
+@keyframes decorationFloat {
+    0%, 100% {
+        transform: translateY(0)
+                   rotate(var(--rotation));
+    }
+
+    50% {
+        transform: translateY(-15px)
+                   rotate(var(--rotation));
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 900px) {
+    .decoration-container {
+        display: none;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .decoration {
+        animation: none;
+        transform: rotate(var(--rotation));
+    }
 }
 
