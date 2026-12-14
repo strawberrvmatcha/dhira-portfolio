@@ -1148,3 +1148,102 @@ body.dark-mode .archive-featured-badge {
 body.dark-mode .archive-featured-badge i {
     color: #F2CE91;
 }
+
+/* ========================================
+   AUTOMATIC PROJECT PROGRESS
+   ======================================== */
+
+.archive-progress {
+    padding: 14px;
+    margin-bottom: 20px;
+
+    background: var(--project-accent);
+    border: 1px solid var(--project-border);
+    border-radius: 12px;
+}
+
+.archive-progress-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.archive-progress-header span {
+    font-size: 11px;
+    color: var(--project-text);
+}
+
+.archive-progress-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--project-text);
+}
+
+.archive-progress-track {
+    width: 100%;
+    height: 8px;
+    background: #943D4E25;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.archive-progress-fill {
+    width: 0;
+    height: 100%;
+    background: #943D4E;
+    border-radius: 30px;
+    transition: width 0.8s ease;
+}
+
+.archive-progress-description {
+    font-size: 10px;
+    color: var(--project-muted);
+    margin-top: 10px;
+}
+
+.archive-progress-source {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-size: 10px;
+    color: var(--project-muted);
+}
+
+/* COMPLETED PROJECT */
+
+.archive-progress[data-status="completed"]
+.archive-progress-fill {
+    background: #397650;
+}
+
+/* DARK MODE */
+
+body.dark-mode .archive-progress-track {
+    background: #FFF5E825;
+}
+
+body.dark-mode .archive-progress-fill {
+    background: #FFA9CE;
+}
+
+body.dark-mode
+.archive-progress[data-status="completed"]
+.archive-progress-fill {
+    background: #A9E0B8;
+}
+
+/* HIDDEN ELEMENTS */
+
+.archive-progress[hidden],
+.archive-progress-source[hidden] {
+    display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .archive-progress-fill {
+        transition: none;
+    }
+}

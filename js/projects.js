@@ -3,11 +3,57 @@
    ======================================== */
 
 let projectData = [];
+let automaticProgress = null;
 
+async function loadAutomaticProgress() {
+
+    try {
+
+        const response = await fetch(
+            "data/progress.json",
+            { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+            throw new Error("Progress unavailable.");
+        }
+
+        const data = await response.json();
+
+        if (
+            data.projectId !== "dhira-portfolio" ||
+            !Number.isFinite(data.progress) ||
+            data.progress < 0 ||
+            data.progress > 100
+        ) {
+            throw new Error("Invalid progress data.");
+        }
+
+        automaticProgress = data;
+
+    } catch (error) {
+
+        automaticProgress = null;
+
+        console.warn(
+            "Automatic progress unavailable:",
+            error
+        );
+
+    }
+}
 
 /* CALCULATE PROJECT PROGRESS */
 
 function getProjectProgress(project) {
+
+    if (project.id === "dhira-portfolio") {
+
+        return automaticProgress
+            ? automaticProgress.progress
+            : null;
+
+    }
 
     const milestones = project.milestones || [];
 
@@ -61,6 +107,8 @@ async function loadProjects() {
             throw new Error("Invalid project data format.");
         }
 
+        await loadAutomaticProgress();
+        
         renderProjectStatistics();
         initialiseArchive();
 
@@ -236,6 +284,42 @@ function createArchiveCard(project) {
 
             <div class="archive-technologies"></div>
 
+<div class="archive-progress" hidden>
+
+    <div class="archive-progress-header">
+
+        <span>Development Progress</span>
+
+        <strong class="archive-progress-value">
+            0%
+        </strong>
+
+    </div>
+
+    <div class="archive-progress-track"
+         role="progressbar"
+         aria-label="Development progress"
+         aria-valuemin="0"
+         aria-valuemax="100"
+         aria-valuenow="0">
+
+        <div class="archive-progress-fill"></div>
+
+    </div>
+
+    <p class="archive-progress-description"></p>
+
+    <div class="archive-progress-source" hidden>
+
+        <i class="fa-brands fa-github"
+           aria-hidden="true"></i>
+
+        <span>Synced with GitHub</span>
+
+    </div>
+
+</div>
+
             <a class="archive-open">
 
                 Open Project
@@ -319,6 +403,65 @@ if (project.featured === true) {
 
     techContainer.hidden = !techContainer.children.length;
 
+
+
+    /* PROJECT PROGRESS */
+
+const progress = getProjectProgress(project);
+
+const progressContainer = card.querySelector(
+    ".archive-progress"
+);
+
+if (progress !== null) {
+
+    progressContainer.hidden = false;
+
+    progressContainer.querySelector(
+        ".archive-progress-value"
+    ).textContent = `${progress}%`;
+
+    progressContainer.querySelector(
+        ".archive-progress-fill"
+    ).style.width = `${progress}%`;
+
+    progressContainer.querySelector(
+        ".archive-progress-track"
+    ).setAttribute("aria-valuenow", progress);
+
+    progressContainer.dataset.status = status;
+
+    const description = progressContainer.querySelector(
+        ".archive-progress-description"
+    );
+
+    if (
+        project.id === "dhira-portfolio" &&
+        automaticProgress
+    ) {
+
+        description.textContent =
+            `${automaticProgress.completedMilestones} of ` +
+            `${automaticProgress.totalMilestones} milestones completed`;
+
+        progressContainer.querySelector(
+            ".archive-progress-source"
+        ).hidden = false;
+
+    } else {
+
+        const milestones = project.milestones || [];
+
+        const completed = milestones.filter(
+            milestone => milestone.completed === true
+        ).length;
+
+        description.textContent =
+            `${completed} of ${milestones.length} milestones completed`;
+
+    }
+
+}
 
     /* COVER IMAGE */
 
