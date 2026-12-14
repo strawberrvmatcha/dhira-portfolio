@@ -2084,3 +2084,64 @@ body.dark-mode .footer-bottom p {
     }
 
 }
+
+/* ========================================
+   ACTIVE NAVIGATION STATE
+   ======================================== */
+
+.navbar a:not(.home-btn) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 30px;
+    white-space: nowrap;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.navbar a.nav-active {
+    background: #FFF5E8;
+    color: #781E32;
+}
+
+body.dark-mode .navbar a.nav-active {
+    background: #FFF5E8;
+    color: #781E32;
+}
+
+/* CONSISTENT NAVIGATION POSITION */
+
+@media (min-width: 901px) {
+
+    .header {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+    }
+
+    .header .logo {
+        justify-self: start;
+    }
+
+    .header .navbar {
+        justify-self: center;
+    }
+
+    .header .theme-btn {
+        justify-self: end;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+}
+
+/* PREVENT LAYOUT SHIFT */
+
+html {
+    scrollbar-gutter: stable;
+}

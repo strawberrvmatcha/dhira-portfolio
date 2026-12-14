@@ -993,12 +993,111 @@ if (achievementSection) {
         },
 
         {
-            title: 'Programme Committee',
+            title: 'Sijil Pelantikan PMFIK 24/25',
             category: 'leadership',
             issuer: 'PMFIK',
-            date: '',
-            role: 'Committee',
-            image: 'leadership/committee-01.jpg',
+            date: 'November 2025',
+            role: 'Economics & Entrepreneurship Executive Committee',
+            image: 'leadership/SijilPelantikanPMFIK.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | Kursus Pengurusan Organisasi',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '11 December 2024',
+            role: 'External Relations & Communications Committee Member',
+            image: 'leadership/Sijil AJK KPO.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | Stellar Night Dinner 3.0',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '24 June 2025',
+            role: 'External Relations & Communications Committee Member',
+            image: 'leadership/stellarNight.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | IT4U 14.0 Programme',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '1 July 2025',
+            role: ' Programme Committee Member',
+            image: 'leadership/IT4US1.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | IT4U 14.0 Series 2 Programme',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '6 August 2025',
+            role: ' Protocol Committee Member',
+            image: 'leadership/IT4US2.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | Metaverse 101',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '21 July 2025',
+            role: 'Exco of Certificate and Souvenir',
+            image: 'leadership/meta1.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | 3D Workshop',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '21 July 2025',
+            role: 'Exco of Certificate and Souvenir',
+            image: 'leadership/meta2.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | E X A C A B',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '21 July 2025',
+            role: 'Exco of Certificate and Souvenir',
+            image: 'leadership/meta3.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | Esport',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '21 July 2025',
+            role: 'Exco of Activities and Safety',
+            image: 'leadership/Esport.jpg',
+            description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | International Final Year Project Conference 2025',
+            category: 'leadership',
+            issuer: 'PMFIK',
+            date: '21 July 2025',
+            role: 'Exco of Certificate and Souvenir',
+            image: 'leadership/IFYPC.jpg',
             description: 'Add your actual responsibilities.',
             credential: ''
         },

@@ -1,0 +1,69 @@
+[
+    {
+        "id": "meowhaven",
+        "title": "MeowHaven",
+        "subtitle": "Cat Adoption Management System",
+        "category": "Mobile Development",
+        "type": "Group Project",
+        "role": "Team Leader",
+        "featured": true,
+        "status": "in-progress",
+        "technologies": [
+            "Flutter",
+            "Dart"
+        ],
+        "cover": "assets/images/projects/meowhaven.jpg",
+        "milestones": []
+    },
+    {
+        "id": "thriftuni",
+        "title": "ThriftUni Marketplace",
+        "subtitle": "Student Marketplace Application",
+        "category": "Mobile Development",
+        "type": "Academic Project",
+        "role": "",
+        "featured": true,
+        "status": "unknown",
+        "technologies": [],
+        "cover": "assets/images/projects/thriftuni.jpg",
+        "milestones": []
+    },
+    {
+        "id": "dhira-portfolio",
+        "title": "Dhira Portfolio",
+        "subtitle": "Personal Portfolio Website",
+        "category": "Web Development",
+        "type": "Individual Project",
+        "role": "Designer & Developer",
+        "featured": false,
+        "status": "in-progress",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "cover": "",
+        "milestones": [
+            {
+                "name": "Home Page",
+                "completed": true
+            },
+            {
+                "name": "About Page",
+                "completed": true
+            },
+            {
+                "name": "Project Page",
+                "completed": false
+            },
+            {
+                "name": "Skills Page",
+                "completed": false
+            },
+            {
+                "name": "Contact Page",
+                "completed": false
+            }
+        ]
+    }
+]

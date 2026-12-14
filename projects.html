@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Dhira</title>
+
+
+    <!-- Google Fonts - Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&family=Monsieur+La+Doulaise&family=Mrs+Saint+Delafield&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+
+    <!-- Font Awesome Icons -->
+        <link rel="stylesheet"
+             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/projects.css">
+
+</head>
+
+<body id="top">
+
+    <!-- Animated Night Sky -->
+    <div class="night-sky" id="night-sky"
+        aria-hidden="true">
+    </div>
+
+<header class="header">
+
+    <a href="index.html" class="logo">Dhira</a>
+
+    <nav class="navbar" aria-label="Main navigation">
+
+    <a href="index.html" class="home-btn" aria-label="Home">
+        <img src="assets/images/profile.jpg"
+             alt="Nadhirah Azian"
+             class="nav-profile">
+    </a>
+
+    <span class="nav-divider"></span>
+
+    <a href="about.html">about</a>
+
+    <a href="projects.html"
+       class="nav-active"
+       aria-current="page">project</a>
+
+    <a href="skills.html">skills</a>
+
+    <a href="contact.html">contact</a>
+
+</nav>
+
+    
+    
+<!-- Celestial Theme Toggle -->
+
+<button class="theme-btn"
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        aria-pressed="false">
+
+    <!-- Sun Icon -->
+
+    <svg class="sun-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <circle cx="30" cy="30" r="12"/>
+
+        <g class="sun-rays">
+            <path d="M30 5V12"/>
+            <path d="M30 48V55"/>
+            <path d="M5 30H12"/>
+            <path d="M48 30H55"/>
+            <path d="M12 12L17 17"/>
+            <path d="M43 43L48 48"/>
+            <path d="M12 48L17 43"/>
+            <path d="M43 17L48 12"/>
+        </g>
+
+    </svg>
+
+    <!-- Moon Icon -->
+
+    <svg class="moon-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <path d="M35 8
+                 A22 22 0 1 0 52 40
+                 A24 24 0 0 1 35 8Z"/>
+
+        <path d="M46 7
+                 Q47 14 54 15
+                 Q47 16 46 23
+                 Q45 16 38 15
+                 Q45 14 46 7Z"/>
+
+    </svg>
+
+</button>
+
+
+
+</header>
+
+
+    
+<!-- Main Content -->
+<main class="projects-main">
+
+    <!-- SECTION 1: PROJECT INTRODUCTION -->
+<section class="project-intro" id="project-intro">
+
+    <span class="project-eyebrow">
+        ✧ FROM IDEAS TO REALITY ✧
+    </span>
+
+    <h1 class="section-title">
+        The Digital Studio
+    </h1>
+
+    <p class="section-description">
+        Where curiosity meets creativity,
+        code and problem-solving.
+    </p>
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+
+    <!-- CREATIVE STUDIO ILLUSTRATION -->
+
+    <div class="studio-art" aria-hidden="true">
+
+        <span class="studio-sparkle sparkle-one">✦</span>
+        <span class="studio-sparkle sparkle-two">✧</span>
+        <span class="studio-sparkle sparkle-three">✦</span>
+
+        <div class="studio-polaroid studio-code">
+
+            <div class="studio-polaroid-image">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <span>code &amp; create</span>
+
+        </div>
+
+        <div class="studio-polaroid studio-design">
+
+            <div class="studio-polaroid-image">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+
+            <span>design &amp; develop</span>
+
+        </div>
+
+        <div class="studio-folder">
+
+            <div class="studio-folder-tab"></div>
+
+            <div class="studio-folder-front">
+
+                <i class="fa-regular fa-folder-open"></i>
+
+                <h2>MY PROJECTS</h2>
+
+                <p>made with love ♡</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DYNAMIC PROJECT STATISTICS -->
+
+    <div class="project-statistics"
+         id="project-statistics"
+         aria-live="polite">
+
+        <article class="project-stat-card">
+
+            <i class="fa-solid fa-folder-open"
+               aria-hidden="true"></i>
+
+            <span class="project-stat-number"
+                  id="total-projects">--</span>
+
+            <p>Total Projects</p>
+
+        </article>
+
+        <article class="project-stat-card">
+
+            <i class="fa-solid fa-code"
+               aria-hidden="true"></i>
+
+            <span class="project-stat-number"
+                  id="ongoing-projects">--</span>
+
+            <p>In Development</p>
+
+        </article>
+
+        <article class="project-stat-card">
+
+            <i class="fa-solid fa-layer-group"
+               aria-hidden="true"></i>
+
+            <span class="project-stat-number"
+                  id="total-categories">--</span>
+
+            <p>Categories</p>
+
+        </article>
+
+    </div>
+
+    <p id="project-data-message" role="status"></p>
+
+</section>
+
+    <!-- SECTION 2: FEATURED WORK -->
+
+    <!-- SECTION 3: PROJECT ARCHIVE -->
+<section class="archive-section" id="project-archive">
+
+    <span class="project-eyebrow">
+        ✧ THE PROJECT ARCHIVE ✧
+    </span>
+
+    <h2 class="section-title">
+        Explore My Creations
+    </h2>
+
+    <p class="section-description">
+        Every project tells a different story.
+    </p>
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+
+    <!-- SEARCH AND FILTERS -->
+
+    <div class="archive-toolbar">
+
+        <div class="archive-search">
+
+            <i class="fa-solid fa-magnifying-glass"
+               aria-hidden="true"></i>
+
+            <input type="search"
+                   id="archive-search"
+                   placeholder="Search projects or technologies..."
+                   aria-label="Search projects">
+
+        </div>
+
+        <div class="archive-categories"
+             id="archive-categories">
+        </div>
+
+        <div class="archive-controls">
+
+            <p id="archive-count"
+               aria-live="polite">
+            </p>
+
+            <div class="archive-filter-actions">
+
+                <select id="archive-status"
+                        aria-label="Filter project status">
+
+                    <option value="all">All Statuses</option>
+                    <option value="completed">Completed</option>
+                    <option value="in-progress">In Development</option>
+                    <option value="prototype">Prototype</option>
+                    <option value="planned">Planned</option>
+                    <option value="unknown">Not Specified</option>
+
+                </select>
+
+                <button type="button"
+                        id="archive-reset">
+
+                    <i class="fa-solid fa-rotate-left"
+                       aria-hidden="true"></i>
+
+                    Reset
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DYNAMIC PROJECT CARDS -->
+
+    <div class="archive-grid" id="archive-grid">
+    </div>
+
+
+    <!-- EMPTY STATE -->
+
+    <div class="archive-empty"
+         id="archive-empty"
+         hidden>
+
+        <i class="fa-regular fa-folder-open"
+           aria-hidden="true"></i>
+
+        <h3>No projects found</h3>
+
+        <p>Try another keyword or category.</p>
+
+    </div>
+
+
+    <!-- PAGINATION -->
+
+    <div class="archive-pagination"
+         id="archive-pagination"
+         hidden>
+
+        <button type="button"
+                id="archive-prev"
+                aria-label="Previous page">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <span id="archive-page"></span>
+
+        <button type="button"
+                id="archive-next"
+                aria-label="Next page">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- SECTION 4: THE LEARNING LAB -->
+
+
+    <!-- SECTION 5: CURRENTLY BUILDING -->
+
+
+<!-- =========================
+     FOOTER SECTION
+========================= -->
+
+<footer class="footer">
+
+    <!-- Decorative Divider -->
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <div class="footer-content">
+
+        <span class="footer-label">
+            LET'S CONNECT
+        </span>
+
+        <h2 class="footer-title">
+            Let's Build Something Together!
+        </h2>
+
+        <p class="footer-description">
+            I'm always open to new ideas, exciting projects, and opportunities to learn and grow. Let's connect!
+        </p>
+
+
+        <!-- Footer Buttons -->
+
+        <div class="footer-buttons">
+
+            <a href="mailto:nurhafilahnadhirah@gmail.com"
+               class="footer-btn email-btn">
+
+                <i class="fa-regular fa-envelope"></i>
+                Email me
+
+            </a>
+
+            <a href="assets/documents/nadhirah-resume.pdf"
+               class="footer-btn resume-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View my resume
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- Social Media Icons -->
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/nadhirahazian/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/strawberrvmatcha"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://youtube.com/@nvdhrh"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="https://www.instagram.com/nadhirahazian"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Copyright -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Nadhirah Azian. All rights reserved.
+        </p>
+
+        <p>
+            Designed &amp; developed by Dhira ♡
+        </p>
+
+    </div>
+
+</footer>
+
+
+</main>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/projects.js"></script>
+
+</body>
+</html>
+
