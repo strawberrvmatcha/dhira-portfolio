@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Details | Dhira</title>
+
+
+    <!-- Google Fonts - Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&family=Monsieur+La+Doulaise&family=Mrs+Saint+Delafield&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+
+    <!-- Font Awesome Icons -->
+        <link rel="stylesheet"
+             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/project-detail.css">
+
+</head>
+
+<body id="top">
+
+    <!-- Animated Night Sky -->
+    <div class="night-sky" id="night-sky"
+        aria-hidden="true">
+    </div>
+
+<header class="header">
+
+    <a href="index.html" class="logo">Dhira</a>
+
+    <nav class="navbar" aria-label="Main navigation">
+
+    <a href="index.html" class="home-btn" aria-label="Home">
+        <img src="assets/images/profile.jpg"
+             alt="Nadhirah Azian"
+             class="nav-profile">
+    </a>
+
+    <span class="nav-divider"></span>
+
+    <a href="about.html">about</a>
+
+    <a href="projects.html"
+       class="nav-active"
+       aria-current="page">project</a>
+
+    <a href="skills.html">skills</a>
+
+    <a href="contact.html">contact</a>
+
+</nav>
+
+    
+    
+<!-- Celestial Theme Toggle -->
+
+<button class="theme-btn"
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        aria-pressed="false">
+
+    <!-- Sun Icon -->
+
+    <svg class="sun-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <circle cx="30" cy="30" r="12"/>
+
+        <g class="sun-rays">
+            <path d="M30 5V12"/>
+            <path d="M30 48V55"/>
+            <path d="M5 30H12"/>
+            <path d="M48 30H55"/>
+            <path d="M12 12L17 17"/>
+            <path d="M43 43L48 48"/>
+            <path d="M12 48L17 43"/>
+            <path d="M43 17L48 12"/>
+        </g>
+
+    </svg>
+
+    <!-- Moon Icon -->
+
+    <svg class="moon-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <path d="M35 8
+                 A22 22 0 1 0 52 40
+                 A24 24 0 0 1 35 8Z"/>
+
+        <path d="M46 7
+                 Q47 14 54 15
+                 Q47 16 46 23
+                 Q45 16 38 15
+                 Q45 14 46 7Z"/>
+
+    </svg>
+
+</button>
+
+
+
+</header>
+
+
+    
+<!-- Main Content -->
+<main class="project-detail-main">
+
+    <!-- BACK NAVIGATION -->
+
+    <div class="detail-navigation">
+
+        <a href="projects.html" class="back-to-projects">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to all projects
+
+        </a>
+
+    </div>
+
+    <!-- LOADING STATE -->
+
+    <div id="project-loading" role="status">
+
+        <i class="fa-solid fa-spinner fa-spin"></i>
+
+        <p>Loading project details...</p>
+
+    </div>
+
+    <!-- ERROR STATE -->
+
+    <div id="project-error" hidden>
+
+        <i class="fa-regular fa-folder-open"></i>
+
+        <h2>Project not found</h2>
+
+        <p>The requested project is unavailable.</p>
+
+        <a href="projects.html">Back to projects</a>
+
+    </div>
+
+    <!-- DYNAMIC PROJECT CONTENT -->
+
+    <div id="project-detail-content" hidden>
+
+        <!-- Project details will appear here -->
+
+    </div>
+
+<!-- =========================
+     FOOTER SECTION
+========================= -->
+
+<footer class="footer">
+
+    <!-- Decorative Divider -->
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <div class="footer-content">
+
+        <span class="footer-label">
+            LET'S CONNECT
+        </span>
+
+        <h2 class="footer-title">
+            Let's Build Something Together!
+        </h2>
+
+        <p class="footer-description">
+            I'm always open to new ideas, exciting projects, and opportunities to learn and grow. Let's connect!
+        </p>
+
+
+        <!-- Footer Buttons -->
+
+        <div class="footer-buttons">
+
+            <a href="mailto:nurhafilahnadhirah@gmail.com"
+               class="footer-btn email-btn">
+
+                <i class="fa-regular fa-envelope"></i>
+                Email me
+
+            </a>
+
+            <a href="assets/documents/nadhirah-resume.pdf"
+               class="footer-btn resume-btn"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View my resume
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- Social Media Icons -->
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/nadhirahazian/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/strawberrvmatcha"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://youtube.com/@nvdhrh"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="https://www.instagram.com/nadhirahazian"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Copyright -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Nadhirah Azian. All rights reserved.
+        </p>
+
+        <p>
+            Designed &amp; developed by Dhira ♡
+        </p>
+
+    </div>
+
+</footer>
+
+
+</main>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/project-detail.js"></script>
+
+</body>
+</html>
+
