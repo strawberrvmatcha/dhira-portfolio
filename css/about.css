@@ -2593,4 +2593,2002 @@ body.dark-mode .achievement-logo {
     }
 }
 
+/* =========================
+   ABOUT MOBILE REFINEMENT
+========================= */
 
+@media (max-width: 600px) {
+
+    /* SECTION LAYOUT */
+
+    .about-intro,
+    .leadership-section,
+    .creative-section,
+    .achievement-section {
+        min-height: auto;
+        height: auto;
+        padding: 28px 18px;
+        margin-bottom: 28px;
+        box-sizing: border-box;
+        scroll-margin-top: 80px;
+    }
+
+    /* SECTION HEADINGS */
+
+    .about-intro .section-title,
+    .leadership-section .section-title,
+    .creative-section .section-title,
+    .achievement-section .section-title {
+        font-size: clamp(28px, 8vw, 34px);
+        line-height: 1.25;
+    }
+
+    .about-intro .section-description,
+    .leadership-section .section-description,
+    .creative-section .section-description,
+    .achievement-section .section-description {
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 300px;
+        margin: 12px auto;
+    }
+
+    .about-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    /* ABOUT INTRODUCTION */
+
+    .about-intro-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        margin-top: 25px;
+    }
+
+    .about-photo-area {
+        width: 200px;
+        max-width: 75%;
+        margin: 8px auto;
+    }
+
+    .about-polaroid {
+        padding: 8px 8px 12px;
+        border-radius: 14px;
+        animation: none;
+        transform: rotate(-3deg);
+    }
+
+    .about-polaroid img {
+        border-radius: 9px;
+        aspect-ratio: 4 / 5;
+    }
+
+    .about-polaroid p {
+        font-size: 20px;
+        margin-top: 8px;
+    }
+
+    .photo-backdrop {
+        border-radius: 14px;
+    }
+
+    .about-sparkle {
+        font-size: 23px;
+    }
+
+    .sparkle-left {
+        top: -12px;
+        left: -15px;
+    }
+
+    .sparkle-right {
+        right: -15px;
+    }
+
+    /* INTRODUCTION TEXT */
+
+    .about-text {
+        text-align: left;
+        min-width: 0;
+    }
+
+    .about-text h2 {
+        font-size: 23px;
+        margin: 10px 0 15px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+
+    /* ACADEMIC HIGHLIGHTS */
+
+    .academic-highlights {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        margin-top: 20px;
+    }
+
+    .highlight-card {
+        min-width: 0;
+        padding: 12px 5px;
+        border-radius: 12px;
+    }
+
+    .highlight-card i {
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+
+    .highlight-card h3 {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .highlight-card p {
+        font-size: 11px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    /* LEADERSHIP & EXPERIENCES */
+
+    .leadership-container {
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .experience-card,
+    .experience-card:nth-child(even),
+    .experience-card.reverse {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
+        gap: 18px;
+        border-radius: 18px;
+    }
+
+    .experience-card .experience-photo,
+    .experience-card:nth-child(even) .experience-photo,
+    .experience-card.reverse .experience-photo {
+        width: 100%;
+        max-width: 210px;
+        box-sizing: border-box;
+        padding: 7px 7px 10px;
+        transform: rotate(-2deg);
+    }
+
+    .experience-photo span {
+        font-size: 19px;
+        margin-top: 6px;
+    }
+
+    .experience-card .experience-content,
+    .experience-card:nth-child(even) .experience-content,
+    .experience-card.reverse .experience-content {
+        text-align: left;
+        min-width: 0;
+    }
+
+    .experience-content h3 {
+        font-size: 21px;
+    }
+
+    .experience-content h4,
+    .experience-content p,
+    .experience-content .experience-role {
+        font-size: 14px;
+    }
+
+    .experience-tags {
+        justify-content: flex-start;
+        gap: 6px;
+    }
+
+    .experience-tags span {
+        font-size: 11px;
+        padding: 5px 9px;
+    }
+
+    .experience-filters {
+        gap: 6px;
+        margin-top: 18px;
+    }
+
+    .experience-filter {
+        font-size: 12px;
+        padding: 7px 11px;
+        min-height: 36px;
+    }
+
+    .experience-details summary,
+    .experience-details li {
+        font-size: 13px;
+    }
+
+    /* CREATIVE CORNER */
+
+    .creative-intro {
+        font-size: 14px;
+    }
+
+    .creative-albums {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 210px;
+        gap: 26px;
+        margin-top: 30px;
+    }
+
+    .album-front {
+        padding: 10px 6px;
+    }
+
+    .album-front h3 {
+        font-size: 16px;
+    }
+
+    .album-description {
+        font-size: 13px;
+    }
+
+    .creative-gallery {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 240px;
+        gap: 16px;
+    }
+
+    .creative-card {
+        padding: 9px;
+        border-radius: 14px;
+    }
+
+    .creative-preview {
+        aspect-ratio: 4 / 5;
+        padding: 6px;
+        box-sizing: border-box;
+    }
+
+    .creative-info h3 {
+        font-size: 15px;
+    }
+
+    .creative-info p {
+        font-size: 13px;
+    }
+
+    /* ACHIEVEMENTS */
+
+    .achievement-feature {
+        grid-template-columns: minmax(0, 1fr);
+        text-align: center;
+        padding: 18px;
+        gap: 15px;
+        border-radius: 18px;
+        margin-top: 25px;
+    }
+
+    .achievement-logo {
+        width: 85px;
+        animation: none;
+    }
+
+    .achievement-content h3 {
+        font-size: 23px;
+    }
+
+    .achievement-university {
+        font-size: 13px;
+    }
+
+    .semester-badges {
+        justify-content: center;
+        gap: 6px;
+        margin: 15px 0;
+    }
+
+    .semester-badges span {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+
+    .achievement-highlights {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .achievement-small {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .achievement-small h3 {
+        font-size: 19px;
+    }
+
+    .achievement-small > i {
+        font-size: 23px;
+        margin-bottom: 8px;
+    }
+
+    /* CERTIFICATE LIBRARY */
+
+    .certificate-library {
+        margin-top: 40px;
+        scroll-margin-top: 80px;
+    }
+
+    .library-title {
+        font-size: 30px;
+    }
+
+    .library-container {
+        padding: 12px;
+        border-radius: 16px;
+    }
+
+    .certificate-search {
+        padding: 10px 12px;
+        margin-bottom: 15px;
+    }
+
+    .certificate-search input,
+    #certificate-select {
+        font-size: 16px;
+    }
+
+    .certificate-row {
+        grid-template-columns: 55px minmax(0, 1fr) 12px;
+        gap: 8px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .certificate-row h4 {
+        font-size: 13px;
+    }
+
+    .certificate-row p {
+        font-size: 12px;
+    }
+
+    /* IMAGE & CERTIFICATE PREVIEW */
+
+    .artwork-lightbox,
+    .certificate-lightbox {
+        width: calc(100% - 28px);
+        max-height: 85dvh;
+        padding: 16px;
+        border-radius: 16px;
+        box-sizing: border-box;
+    }
+
+    .lightbox-image img,
+    #cert-detail-image {
+        max-height: 45dvh;
+    }
+
+    .lightbox-info h3,
+    .certificate-details h3 {
+        font-size: 20px;
+    }
+
+    .lightbox-info p,
+    .certificate-details p {
+        font-size: 14px;
+    }
+}
+
+/* Prevent sticky hover effects on mobile */
+
+@media (max-width: 600px) and (hover: none) {
+
+    .highlight-card:hover,
+    .experience-card:hover,
+    .creative-card:hover,
+    .album-card:hover,
+    .achievement-small:hover,
+    .certificate-row:hover {
+        transform: none;
+    }
+}
+
+/* =========================
+   MOBILE PROFILE & HIGHLIGHTS
+========================= */
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr)
+                               minmax(0, 1.1fr);
+        column-gap: 14px;
+        row-gap: 20px;
+        align-items: center;
+    }
+
+    .about-intro > * {
+        grid-column: 1 / -1;
+    }
+
+    .about-intro-container {
+        display: contents;
+    }
+
+    /* Profile on the left */
+
+    .about-photo-area {
+        grid-column: 1;
+        grid-row: 4;
+
+        width: 100%;
+        max-width: 140px;
+        margin: 0 auto;
+    }
+
+    .about-polaroid {
+        padding: 6px 6px 10px;
+        border-radius: 12px;
+    }
+
+    .about-polaroid p {
+        font-size: 16px;
+    }
+
+    .about-sparkle {
+        font-size: 18px;
+    }
+
+    /* Academic highlights on the right */
+
+    .academic-highlights {
+        grid-column: 2;
+        grid-row: 4;
+
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+
+        width: 100%;
+        gap: 8px;
+        margin: 0;
+    }
+
+    .highlight-card {
+        display: grid;
+        grid-template-columns: 24px minmax(0, 1fr);
+        column-gap: 8px;
+
+        align-items: center;
+        text-align: left;
+
+        padding: 10px 8px;
+        border-radius: 12px;
+    }
+
+    .highlight-card i {
+        grid-column: 1;
+        grid-row: 1 / 3;
+
+        font-size: 18px;
+        margin: 0;
+        text-align: center;
+    }
+
+    .highlight-card h3 {
+        grid-column: 2;
+        font-size: 14px;
+    }
+
+    .highlight-card p {
+        grid-column: 2;
+        font-size: 10px;
+        margin-top: 3px;
+    }
+
+    /* Personal introduction below */
+
+    .about-text {
+        grid-column: 1 / -1;
+        grid-row: 5;
+
+        text-align: left;
+        margin-top: 5px;
+    }
+
+    .about-text h2 {
+        font-size: 23px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+/* =========================
+   COMPACT MOBILE APP DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    /* Compact Section Layout */
+
+    .about-intro,
+    .leadership-section,
+    .creative-section,
+    .achievement-section {
+        padding: 16px 16px 22px;
+        margin-bottom: 12px;
+        min-height: auto;
+    }
+
+    .about-intro {
+        column-gap: 12px;
+        row-gap: 8px;
+        align-items: center;
+    }
+
+    /* Page Title */
+
+    .about-intro .section-title {
+        font-size: 24px;
+        line-height: 1.2;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Section Titles */
+
+    .leadership-section .section-title,
+    .creative-section .section-title,
+    .achievement-section .section-title,
+    .library-title {
+        font-size: 22px;
+        line-height: 1.3;
+        margin: 5px 0;
+    }
+
+    /* Descriptions */
+
+    .about-intro .section-description,
+    .leadership-section .section-description,
+    .creative-section .section-description,
+    .achievement-section .section-description,
+    .library-description {
+        font-size: 11px;
+        line-height: 1.5;
+        margin: 3px auto;
+        padding: 0;
+    }
+
+    /* Reduce Divider Spacing */
+
+    .about-intro .hero-divider,
+    .leadership-section .hero-divider,
+    .creative-section .hero-divider,
+    .achievement-section .hero-divider {
+        width: 75%;
+        margin: 6px auto;
+        padding: 0;
+        gap: 8px;
+    }
+
+    .about-intro .divider-symbol,
+    .leadership-section .divider-symbol,
+    .creative-section .divider-symbol,
+    .achievement-section .divider-symbol {
+        font-size: 14px;
+    }
+
+    /* Profile Photo */
+
+    .about-photo-area {
+        max-width: 115px;
+        margin: 5px auto;
+    }
+
+    .about-polaroid {
+        padding: 5px 5px 8px;
+        border-radius: 10px;
+    }
+
+    .about-polaroid img {
+        border-radius: 6px;
+    }
+
+    .about-polaroid p {
+        font-size: 13px;
+        margin-top: 5px;
+    }
+
+    .about-sparkle {
+        font-size: 15px;
+    }
+
+    /* Academic Highlights */
+
+    .academic-highlights {
+        gap: 5px;
+        margin: 0;
+    }
+
+    .highlight-card {
+        grid-template-columns: 18px minmax(0, 1fr);
+        column-gap: 7px;
+        padding: 7px 8px;
+        border-radius: 10px;
+    }
+
+    .highlight-card i {
+        font-size: 15px;
+    }
+
+    .highlight-card h3 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .highlight-card p {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-top: 2px;
+    }
+
+    /* Personal Introduction */
+
+    .about-text {
+        margin-top: 8px;
+    }
+
+    .about-text h2 {
+        font-size: 16px;
+        line-height: 1.4;
+        margin: 5px 0 8px;
+    }
+
+    .about-text p {
+        font-size: 12px;
+        line-height: 1.6;
+        margin-bottom: 8px;
+    }
+
+    /* Category Labels */
+
+    .about-label,
+    .experience-category,
+    .achievement-label,
+    .creative-category {
+        font-size: 9px;
+        letter-spacing: 1px;
+        line-height: 1.4;
+    }
+
+    /* Card Headings */
+
+    .experience-content h3,
+    .creative-info h3,
+    .album-front h3,
+    .achievement-small h3,
+    .album-heading h3 {
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 5px 0;
+    }
+
+    .achievement-content h3 {
+        font-size: 16px;
+        margin: 6px 0;
+    }
+
+    /* Subheadings */
+
+    .experience-content h4,
+    .experience-content .experience-role,
+    .achievement-university {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* General Body Text */
+
+    .experience-content p,
+    .experience-details li,
+    .creative-intro,
+    .achievement-content p,
+    .achievement-small p,
+    .lightbox-info p,
+    .certificate-details p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .experience-content p {
+        margin-top: 7px;
+    }
+
+    /* Compact Cards */
+
+    .experience-card,
+    .experience-card:nth-child(even),
+    .experience-card.reverse {
+        padding: 12px;
+        gap: 12px;
+        border-radius: 14px;
+    }
+
+    .leadership-container {
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .experience-card .experience-photo,
+    .experience-card:nth-child(even) .experience-photo,
+    .experience-card.reverse .experience-photo {
+        max-width: 170px;
+    }
+
+    .experience-photo span {
+        font-size: 15px;
+        margin-top: 5px;
+    }
+
+    /* Secondary Text */
+
+    .experience-content .experience-date,
+    .experience-count,
+    .album-description,
+    .creative-info p,
+    .album-heading p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* Filters */
+
+    .experience-filters {
+        gap: 5px;
+        margin: 12px auto 8px;
+    }
+
+    .experience-filter {
+        font-size: 10px;
+        padding: 5px 9px;
+        min-height: 32px;
+    }
+
+    /* Tags */
+
+    .experience-tags {
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    .experience-tags span,
+    .semester-badges span {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+
+    /* Expandable Details */
+
+    .experience-details {
+        margin-top: 10px;
+        padding-top: 8px;
+    }
+
+    .experience-details summary,
+    .experience-link,
+    .experience-more,
+    .album-back,
+    .achievement-link {
+        font-size: 11px;
+    }
+
+    /* Creative Corner */
+
+    .creative-intro {
+        margin: 10px auto;
+    }
+
+    .creative-albums {
+        margin-top: 20px;
+        gap: 20px;
+    }
+
+    .album-description {
+        margin-top: 8px;
+    }
+
+    .album-front p,
+    .album-open {
+        font-size: 10px;
+    }
+
+    /* Achievements */
+
+    .achievement-feature {
+        padding: 12px;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .achievement-small {
+        padding: 12px;
+    }
+
+    .achievement-logo {
+        width: 65px;
+    }
+
+    .semester-badges {
+        margin: 10px 0;
+    }
+
+    /* Certificate Library */
+
+    .certificate-library {
+        margin-top: 25px;
+    }
+
+    .library-container {
+        padding: 10px;
+    }
+
+    .certificate-row h4 {
+        font-size: 12px;
+    }
+
+    .certificate-row p,
+    #certificate-count,
+    #cert-page {
+        font-size: 10px;
+    }
+
+    .certificate-row {
+        padding: 8px;
+        gap: 7px;
+    }
+
+    /* Prevent iPhone Auto Zoom */
+
+    .certificate-search input,
+    #certificate-select {
+        font-size: 16px;
+    }
+
+    /* Popup Titles */
+
+    .lightbox-info h3,
+    .certificate-details h3 {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   MOBILE PYRAMID ALBUMS
+========================= */
+
+@media (max-width: 600px) {
+
+    .creative-section {
+        padding: 20px 16px;
+    }
+
+    .creative-section .section-title {
+        font-size: 24px;
+        margin: 6px 0;
+    }
+
+    .creative-section .section-description {
+        font-size: 12px;
+        margin: 5px auto;
+    }
+
+    .creative-section .hero-divider {
+        margin: 8px auto;
+    }
+
+    .creative-intro {
+        font-size: 12px;
+        line-height: 1.6;
+        margin: 10px auto 15px;
+    }
+
+    /* Pyramid Layout */
+
+    .creative-albums {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 18px 12px;
+
+        max-width: 290px;
+        margin: 18px auto 0;
+
+        align-items: start;
+    }
+
+    .album-card {
+        width: 100%;
+        max-width: 135px;
+        justify-self: center;
+    }
+
+    /* Centre the last folder if odd */
+
+    .album-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+
+    /* Smaller Folder */
+
+    .album-folder {
+        aspect-ratio: 1.1 / 1;
+        margin-top: 12px;
+        border-radius: 0 12px 12px 12px;
+    }
+
+    .album-folder::before {
+        top: -12px;
+        height: 12px;
+        border-radius: 8px 10px 0 0;
+    }
+
+    .album-sheet {
+        padding: 3px;
+        border-radius: 3px;
+    }
+
+    .album-artworks {
+        inset: 0 0 35%;
+    }
+
+    /* Folder Text */
+
+    .album-front {
+        padding: 8px 4px;
+        border-radius: 8px 8px 11px 11px;
+    }
+
+    .album-front h3 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .album-front p {
+        font-size: 10px;
+        margin-top: 3px;
+    }
+
+    .album-open {
+        font-size: 10px;
+        margin-top: 4px;
+    }
+
+    .album-description {
+        font-size: 11px;
+        line-height: 1.4;
+        margin-top: 7px;
+    }
+
+    .album-placeholder {
+        font-size: 25px;
+    }
+}
+
+/* =========================
+   MOBILE COMPACT GALLERY
+========================= */
+
+@media (max-width: 600px) {
+
+    /* Three posters per row */
+
+    .creative-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        max-width: 100%;
+        gap: 6px;
+        margin: 12px auto;
+    }
+
+    /* Compact poster card */
+
+    .creative-card {
+        width: 100%;
+        min-width: 0;
+        padding: 4px;
+        border-radius: 8px;
+        box-sizing: border-box;
+    }
+
+    /* Poster image */
+
+    .creative-preview {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 4;
+        padding: 3px;
+        border-radius: 5px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .creative-preview img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 4px;
+    }
+
+    /* Poster information */
+
+    .creative-info {
+        padding: 5px 2px;
+    }
+
+    .creative-info h3 {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 3px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .creative-info p {
+        font-size: 10px;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+    .creative-category {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Collection heading */
+
+    .album-heading {
+        margin-bottom: 8px;
+    }
+
+    .album-heading h3 {
+        font-size: 15px;
+        margin: 6px 0;
+    }
+
+    .album-heading p {
+        font-size: 11px;
+        margin: 4px 0;
+    }
+
+    .album-back {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+}
+
+/* =========================
+   MOBILE COMPACT ARTWORK POPUP
+========================= */
+
+@media (max-width: 600px) {
+
+    /* Popup container */
+
+    .artwork-lightbox {
+        width: calc(100% - 40px);
+        max-width: 300px;
+        max-height: 80dvh;
+
+        padding: 12px;
+        gap: 10px;
+
+        border-radius: 14px;
+        box-sizing: border-box;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    /* Smaller poster */
+
+    .artwork-lightbox .lightbox-image {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 0;
+        margin: 0 auto 8px;
+    }
+
+    .artwork-lightbox .lightbox-image img {
+        display: block;
+        width: auto;
+        height: auto;
+
+        max-width: 160px;
+        max-height: 180px;
+
+        object-fit: contain;
+        margin: 0 auto;
+        border-radius: 6px;
+    }
+
+    /* Information container */
+
+    .artwork-lightbox .lightbox-info {
+        padding: 4px;
+        margin: 0;
+        gap: 6px;
+    }
+
+    /* Category */
+
+    .artwork-lightbox #artwork-category {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+        line-height: 1.4;
+        margin: 0 0 5px;
+    }
+
+    /* Artwork title */
+
+    .artwork-lightbox .lightbox-info h3 {
+        font-size: 15px;
+        line-height: 1.4;
+        margin: 5px 0;
+    }
+
+    /* Design Purpose, Contribution, Tools */
+
+    .artwork-lightbox .lightbox-info h4 {
+        font-size: 12px;
+        line-height: 1.4;
+        margin: 10px 0 4px;
+    }
+
+    /* All descriptions */
+
+    .artwork-lightbox .lightbox-info p,
+    .artwork-lightbox .lightbox-info li {
+        font-size: 12px;
+        line-height: 1.5;
+        margin: 3px 0 6px;
+    }
+
+    /* Tool tags */
+
+    .artwork-lightbox .lightbox-info span {
+        font-size: 10px;
+    }
+
+    /* Close button */
+
+    .artwork-lightbox .lightbox-close {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+        top: 8px;
+        right: 8px;
+    }
+}
+
+/* =========================
+   COMPACT MOBILE INTRODUCTION
+========================= */
+
+@media (max-width: 600px) {
+
+    /* Reduce empty space at the top */
+
+    .about-intro {
+        min-height: 0;
+        height: auto;
+
+        padding: 4px 16px 20px;
+        margin-top: 0;
+        margin-bottom: 20px;
+
+        column-gap: 10px;
+        row-gap: 10px;
+
+        align-content: start;
+        justify-content: center;
+    }
+
+    /* Main heading */
+
+    .about-intro .section-title {
+        font-size: 24px;
+        line-height: 1.2;
+        margin: 0;
+        padding: 0;
+    }
+
+    .about-intro .section-description {
+        font-size: 11px;
+        line-height: 1.5;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    /* Decorative divider */
+
+    .about-intro .hero-divider {
+        width: 65%;
+        max-width: 220px;
+        margin: 2px auto 4px;
+        padding: 0;
+    }
+
+    /* Profile photo */
+
+    .about-photo-area {
+        width: 100%;
+        max-width: 115px;
+        margin: 0 auto;
+    }
+
+    .about-polaroid {
+        padding: 5px 5px 7px;
+        border-radius: 10px;
+    }
+
+    .about-polaroid img {
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+    }
+
+    .about-polaroid p {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .about-sparkle {
+        font-size: 13px;
+    }
+
+    /* Academic cards */
+
+    .academic-highlights {
+        gap: 5px;
+        margin: 0;
+    }
+
+    .highlight-card {
+        min-height: 0;
+        padding: 7px 8px;
+        border-radius: 9px;
+
+        grid-template-columns: 18px minmax(0, 1fr);
+        column-gap: 6px;
+        row-gap: 0;
+    }
+
+    .highlight-card i {
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .highlight-card h3 {
+        font-size: 12px;
+        line-height: 1.3;
+        margin: 0;
+    }
+
+    .highlight-card p {
+        font-size: 10px;
+        line-height: 1.3;
+        margin: 2px 0 0;
+    }
+
+    /* Personal introduction */
+
+    .about-text {
+        margin-top: 4px;
+        padding: 0;
+    }
+
+    .about-text .about-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+        margin: 0 0 5px;
+    }
+
+    .about-text h2 {
+        font-size: 16px;
+        line-height: 1.3;
+        margin: 5px 0 8px;
+    }
+
+    .about-text p {
+        font-size: 12px;
+        line-height: 1.55;
+        margin: 0 0 7px;
+    }
+
+    .about-text p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    main {
+        padding-top: 58px;
+    }
+}
+
+/* =========================
+   MOBILE COMPACT LEADERSHIP
+========================= */
+
+@media (max-width: 600px) {
+
+    .leadership-section {
+        padding: 12px 14px 24px;
+        margin-bottom: 16px;
+    }
+
+    .leadership-section .section-title {
+        font-size: 24px;
+        margin: 5px 0;
+    }
+
+    .leadership-section .section-description {
+        font-size: 12px;
+        line-height: 1.5;
+        margin: 6px auto;
+    }
+
+    .leadership-section .hero-divider {
+        margin: 8px auto;
+    }
+
+    /* Filters in one row */
+
+    .experience-filters {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: center;
+
+        width: 100%;
+        gap: 4px;
+        margin: 12px auto;
+
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .experience-filters::-webkit-scrollbar {
+        display: none;
+    }
+
+    .experience-filter {
+        flex: 0 0 auto;
+        white-space: nowrap;
+
+        font-size: 10px;
+        padding: 6px 7px;
+        min-height: 30px;
+        border-radius: 20px;
+    }
+
+    .experience-count {
+        font-size: 11px;
+        margin: 8px 0;
+    }
+
+    /* Compact experience card */
+
+    .experience-card,
+    .experience-card:nth-child(even),
+    .experience-card.reverse {
+        padding: 12px;
+        gap: 12px;
+        border-radius: 14px;
+    }
+
+    .experience-card .experience-photo,
+    .experience-card:nth-child(even) .experience-photo,
+    .experience-card.reverse .experience-photo {
+        max-width: 155px;
+        margin: 0 auto;
+    }
+
+    .experience-photo span {
+        font-size: 14px;
+    }
+
+    .experience-content h3 {
+        font-size: 15px;
+        margin: 5px 0;
+    }
+
+    .experience-content h4,
+    .experience-content .experience-role {
+        font-size: 12px;
+        margin: 5px 0;
+    }
+
+    .experience-content p {
+        font-size: 12px;
+        line-height: 1.6;
+        margin: 5px 0;
+    }
+
+    .experience-category {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .experience-content .experience-date {
+        font-size: 11px;
+    }
+
+    .experience-tags span {
+        font-size: 10px;
+        padding: 4px 7px;
+    }
+}
+
+/* =========================
+   MOBILE COMPACT ACHIEVEMENTS
+========================= */
+
+@media (max-width: 600px) {
+
+    .achievement-section {
+        padding: 12px 14px 24px;
+        margin-bottom: 16px;
+    }
+
+    .achievement-section .section-title {
+        font-size: 24px;
+        line-height: 1.3;
+        margin: 5px 0;
+    }
+
+    .achievement-section .section-description {
+        font-size: 12px;
+        line-height: 1.5;
+        margin: 6px auto;
+    }
+
+    .achievement-section .hero-divider {
+        margin: 8px auto;
+    }
+
+    /* Compact Dean's List Card */
+
+    .achievement-feature {
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr);
+        align-items: start;
+
+        padding: 12px;
+        gap: 10px;
+        margin-top: 12px;
+
+        border-radius: 12px;
+        text-align: left;
+    }
+
+    .achievement-logo {
+        width: 48px;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .achievement-content {
+        min-width: 0;
+        text-align: left;
+    }
+
+    .achievement-label {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+        margin-bottom: 4px;
+    }
+
+    .achievement-content h3 {
+        font-size: 15px;
+        line-height: 1.4;
+        margin: 4px 0;
+    }
+
+    .achievement-university {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 4px 0;
+    }
+
+    .achievement-content p {
+        font-size: 12px;
+        line-height: 1.5;
+        margin: 6px 0;
+    }
+
+    /* Semester Badges */
+
+    .semester-badges {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px;
+        margin: 8px 0;
+    }
+
+    .semester-badges span {
+        font-size: 10px;
+        padding: 4px 5px;
+        text-align: center;
+    }
+
+    /* IBM & Competition Side by Side */
+
+    .achievement-highlights {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-top: 10px;
+        align-items: stretch;
+    }
+
+    .achievement-small {
+        min-width: 0;
+        width: 100%;
+        padding: 10px;
+        border-radius: 12px;
+        box-sizing: border-box;
+    }
+
+    .achievement-small > i {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .achievement-small .achievement-label {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+        line-height: 1.4;
+    }
+
+    .achievement-small h3 {
+        font-size: 13px;
+        line-height: 1.4;
+        margin: 4px 0;
+    }
+
+    .achievement-small p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin: 5px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .achievement-link {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-top: 6px;
+    }
+}
+
+/* MINI ACHIEVEMENT CARDS */
+
+@media (max-width: 600px) {
+
+    .achievement-highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+        margin-top: 8px;
+        align-items: stretch;
+    }
+
+    .achievement-small {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        padding: 8px;
+        gap: 4px;
+        border-radius: 10px;
+    }
+
+    .achievement-small > i {
+        font-size: 15px;
+        margin: 0;
+    }
+
+    .achievement-small .achievement-label {
+        font-size: 8px;
+        letter-spacing: 0.3px;
+        margin: 0;
+    }
+
+    .achievement-small h3 {
+        font-size: 12px;
+        line-height: 1.3;
+        min-height: 32px;
+        margin: 0;
+    }
+
+    .achievement-small p {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+    .achievement-small .achievement-link {
+        font-size: 10px;
+        line-height: 1.4;
+        margin-top: auto;
+        padding-top: 6px;
+    }
+
+    /* Smaller Dean's List card */
+
+    .achievement-feature {
+        grid-template-columns: 40px minmax(0, 1fr);
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .achievement-logo {
+        width: 40px;
+    }
+
+    .achievement-content h3 {
+        font-size: 13px;
+    }
+
+    .achievement-content p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin: 4px 0;
+    }
+
+    .semester-badges {
+        gap: 3px;
+        margin: 6px 0;
+    }
+
+    .semester-badges span {
+        font-size: 9px;
+        padding: 3px 4px;
+    }
+}
+
+/* ULTRA COMPACT ACHIEVEMENT CARDS */
+
+@media (max-width: 600px) {
+
+    .achievement-highlights {
+        gap: 6px;
+        margin-top: 8px;
+    }
+
+    .achievement-small {
+        display: grid;
+        grid-template-columns: 18px minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        align-items: start;
+        gap: 4px 6px;
+        padding: 8px;
+        border-radius: 9px;
+        min-height: 0;
+    }
+
+    /* Icon beside title */
+
+    .achievement-small > i {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 14px;
+        margin: 2px 0 0;
+    }
+
+    .achievement-small h3 {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.3;
+        min-height: 0;
+        margin: 0;
+    }
+
+    /* Smaller category label */
+
+    .achievement-small .achievement-label {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 8px;
+        font-weight: 400;
+        letter-spacing: 0.3px;
+        line-height: 1.3;
+        margin: 0;
+    }
+
+    /* Description */
+
+    .achievement-small p:not(.achievement-label) {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 2px 0;
+    }
+
+    /* Certificate link */
+
+    .achievement-small .achievement-link {
+        grid-column: 1 / -1;
+        grid-row: 4;
+        align-self: end;
+        font-size: 10px;
+        margin: 0;
+        padding-top: 4px;
+    }
+}
+
+/* =========================
+   COMPACT CERTIFICATE LIBRARY
+========================= */
+
+@media (max-width: 600px) {
+
+    .certificate-library {
+        margin-top: 20px;
+        scroll-margin-top: 60px;
+    }
+
+    .library-title {
+        font-size: 24px;
+        line-height: 1.3;
+        margin: 0 0 5px;
+    }
+
+    .library-description {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 4px 0 10px;
+    }
+
+    /* Main library container */
+
+    .library-container {
+        padding: 8px;
+        border-radius: 12px;
+        gap: 6px;
+    }
+
+    /* Compact search bar */
+
+    .certificate-search {
+        display: flex;
+        align-items: center;
+        height: 34px;
+        min-height: 0;
+        padding: 5px 10px;
+        gap: 6px;
+        margin: 0 0 8px;
+        border-radius: 20px;
+        box-sizing: border-box;
+    }
+
+    .certificate-search i {
+        font-size: 13px;
+    }
+
+    .certificate-search input {
+        font-size: 12px;
+        padding: 0;
+        min-width: 0;
+        line-height: 1.4;
+    }
+
+    /* Category dropdown */
+
+    .library-container label {
+        font-size: 11px;
+        font-weight: 400;
+        margin-bottom: 4px;
+    }
+
+    #certificate-select {
+        width: 100%;
+        height: 34px;
+        min-height: 0;
+        padding: 5px 8px;
+        font-size: 12px;
+        border-radius: 8px;
+        box-sizing: border-box;
+    }
+
+    #certificate-count {
+        font-size: 10px;
+        line-height: 1.4;
+        margin: 8px 0;
+    }
+
+    /* Compact certificate rows */
+
+    .certificate-row {
+        display: grid;
+        grid-template-columns: 36px minmax(0, 1fr) 18px;
+        align-items: center;
+        gap: 7px;
+
+        width: 100%;
+        min-height: 0;
+        height: auto;
+
+        padding: 7px;
+        margin-bottom: 5px;
+
+        border-radius: 8px;
+        box-sizing: border-box;
+    }
+
+    /* Certificate thumbnail */
+
+    .certificate-row img {
+        width: 36px;
+        height: 42px;
+        object-fit: contain;
+        border-radius: 3px;
+    }
+
+    /* Certificate information */
+
+    .certificate-row h4 {
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.3;
+        margin: 0 0 3px;
+    }
+
+    .certificate-row p {
+        font-size: 10px;
+        line-height: 1.4;
+        margin: 1px 0;
+    }
+
+    .certificate-row i {
+        font-size: 14px;
+    }
+
+    /* Pagination */
+
+    .pagination-btn {
+        font-size: 10px;
+        padding: 5px 8px;
+        min-height: 28px;
+    }
+
+    #cert-page {
+        font-size: 10px;
+    }
+}
+
+/* SINGLE SCREEN MOBILE CERTIFICATE LIBRARY */
+
+@media (max-width: 600px) {
+
+    .certificate-library {
+        margin-top: 14px;
+        padding: 0;
+        scroll-margin-top: 60px;
+    }
+
+    .library-title {
+        font-size: 22px;
+        margin: 0 0 4px;
+    }
+
+    .library-description {
+        font-size: 11px;
+        margin: 0 0 8px;
+        line-height: 1.4;
+    }
+
+    .library-container {
+        padding: 8px;
+        gap: 4px;
+        border-radius: 10px;
+    }
+
+    /* Search bar */
+
+    .certificate-search {
+        height: 32px;
+        padding: 4px 8px;
+        margin: 0 0 6px;
+    }
+
+    .certificate-search input {
+        font-size: 12px;
+    }
+
+    .certificate-search i {
+        font-size: 12px;
+    }
+
+    /* Category */
+
+    .library-container label {
+        font-size: 10px;
+        margin: 0 0 4px;
+    }
+
+    #certificate-select {
+        height: 30px;
+        font-size: 11px;
+        padding: 4px 8px;
+        margin: 0;
+    }
+
+    #certificate-count {
+        font-size: 10px;
+        margin: 6px 0;
+    }
+
+    /* Certificate cards */
+
+    .certificate-row {
+        grid-template-columns: 30px minmax(0, 1fr) 18px;
+        min-height: 52px;
+        height: auto;
+        padding: 5px 7px;
+        gap: 6px;
+        margin: 0 0 5px;
+        border-radius: 7px;
+    }
+
+    .certificate-row img {
+        width: 30px;
+        height: 40px;
+        object-fit: contain;
+    }
+
+    .certificate-row h4 {
+        font-size: 11px;
+        line-height: 1.3;
+        margin: 0 0 2px;
+    }
+
+    .certificate-row p {
+        font-size: 10px;
+        line-height: 1.3;
+        margin: 0;
+    }
+
+    .certificate-row i {
+        font-size: 13px;
+    }
+
+    /* Remove extra gaps between cards */
+
+    .certificate-row + .certificate-row {
+        margin-top: 0;
+    }
+
+    /* Pagination */
+
+    .pagination-btn {
+        width: 28px;
+        height: 28px;
+        min-height: 28px;
+        padding: 0;
+        font-size: 11px;
+    }
+
+    #cert-page {
+        font-size: 10px;
+    }
+}

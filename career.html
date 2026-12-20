@@ -37,31 +37,53 @@
     <a href="index.html" class="logo">Dhira</a>
 
     
-    <nav class="navbar" aria-label="Main navigation">
+    
+<nav class="navbar" aria-label="Main navigation">
 
-        <a href="index.html"
-            class="home-btn"
-            aria-label="Home">
+    <a href="index.html"
+       class="home-btn"
+       aria-label="Home">
 
         <img src="assets/images/profile.jpg"
              alt="Nadhirah Azian"
              class="nav-profile">
 
-        </a>
+    </a>
 
-        <span class="nav-divider"></span>
+    <span class="nav-divider"></span>
 
-        <a href="about.html">about</a>
+    <a href="about.html" aria-label="About">
+        <i class="fa-regular fa-user nav-icon"></i>
+        <span class="nav-label">about</span>
+    </a>
 
-        <a href="projects.html">project</a>
+    <a href="projects.html" aria-label="Projects">
+        <i class="fa-solid fa-folder-open nav-icon"></i>
+        <span class="nav-label">project</span>
+    </a>
 
-        <a href="career.html" class="nav-active" aria-current="page">career</a>
+    <a href="career.html"
+       class="nav-active"
+       aria-current="page"
+       aria-label="Career">
 
-        <a href="skills.html">skills</a>
+        <i class="fa-regular fa-compass nav-icon"></i>
+        <span class="nav-label">career</span>
 
-        <a href="contact.html">contact</a>
+    </a>
 
-    </nav>
+    <a href="skills.html" aria-label="Skills">
+        <i class="fa-solid fa-layer-group nav-icon"></i>
+        <span class="nav-label">skills</span>
+    </a>
+
+    <a href="contact.html" aria-label="Contact">
+        <i class="fa-regular fa-envelope nav-icon"></i>
+        <span class="nav-label">contact</span>
+    </a>
+
+</nav>
+
 
 
     
@@ -150,42 +172,7 @@
 
 
 <!-- MINI CAREER COMPASS -->
-<div class="career-compass" aria-hidden="true">
 
-    <svg viewBox="0 0 120 120">
-
-        <circle class="compass-base"
-                cx="60" cy="60" r="45"/>
-
-        <circle class="compass-ring"
-                cx="60" cy="60" r="37"/>
-
-        <g class="compass-directions">
-            <text x="60" y="11">N</text>
-            <text x="60" y="116">S</text>
-            <text x="7" y="63">W</text>
-            <text x="113" y="63">E</text>
-        </g>
-
-        <g class="compass-needle">
-
-            <path class="needle-base"
-                  d="M60 26 L70 60 L60 94 L50 60 Z"/>
-
-            <path class="needle-north"
-                  d="M60 26 L70 60 L60 60 Z"/>
-
-            <path class="needle-south"
-                  d="M60 94 L50 60 L60 60 Z"/>
-
-        </g>
-
-        <circle class="compass-centre"
-                cx="60" cy="60" r="4"/>
-
-    </svg>
-
-</div>
 
 
         <div class="career-quick-nav">
@@ -229,97 +216,150 @@
 
 
 <!-- CAREER FOLDER NAVIGATION -->
-<div class="career-folder-nav" hidden>
 
-    <button type="button"
-            class="career-folder folder-analyst active"
-            data-career="0"
-            aria-pressed="true"
-            aria-controls="career-profile-0">
 
-        <span class="folder-tab"></span>
+<!-- CAREER EXPLORER DASHBOARD -->
+<div class="career-explorer">
 
-        <span class="folder-body">
+    <!-- CAREER SIDEBAR -->
+    <aside class="career-sidebar">
 
-            <i class="fa-solid fa-diagram-project"></i>
+        <div class="career-sidebar-heading">
 
-            <span class="folder-number">PATH 01</span>
+            <!-- PASTE COMPASS HERE -->
 
-            <strong>System Analyst</strong>
+<!-- MINI CAREER COMPASS -->
+<div class="career-compass" aria-hidden="true">
 
-            <span class="folder-subtitle">
-                Analyse & Design
-            </span>
+    <svg viewBox="0 0 120 120">
 
-            <span class="folder-action">
-                Explore career
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
+        <circle class="compass-base"
+                cx="60" cy="60" r="45"/>
 
-        </span>
+        <circle class="compass-ring"
+                cx="60" cy="60" r="37"/>
 
-    </button>
+        <g class="compass-directions">
+            <text x="60" y="11">N</text>
+            <text x="60" y="116">S</text>
+            <text x="7" y="63">W</text>
+            <text x="113" y="63">E</text>
+        </g>
 
-    <button type="button"
-            class="career-folder folder-developer"
-            data-career="1"
-            aria-pressed="false"
-            aria-controls="career-profile-1">
+        <g class="compass-needle">
 
-        <span class="folder-tab"></span>
+            <path class="needle-base"
+                  d="M60 26 L70 60 L60 94 L50 60 Z"/>
 
-        <span class="folder-body">
+            <path class="needle-north"
+                  d="M60 26 L70 60 L60 60 Z"/>
 
-            <i class="fa-solid fa-code"></i>
+            <path class="needle-south"
+                  d="M60 94 L50 60 L60 60 Z"/>
 
-            <span class="folder-number">PATH 02</span>
+        </g>
 
-            <strong>Secure Software Developer</strong>
+        <circle class="compass-centre"
+                cx="60" cy="60" r="4"/>
 
-            <span class="folder-subtitle">
-                Build & Protect
-            </span>
-
-            <span class="folder-action">
-                Explore career
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-
-        </span>
-
-    </button>
-
-    <button type="button"
-            class="career-folder folder-analytics"
-            data-career="2"
-            aria-pressed="false"
-            aria-controls="career-profile-2">
-
-        <span class="folder-tab"></span>
-
-        <span class="folder-body">
-
-            <i class="fa-solid fa-chart-line"></i>
-
-            <span class="folder-number">PATH 03</span>
-
-            <strong>Security Analytics Specialist</strong>
-
-            <span class="folder-subtitle">
-                Detect & Analyse
-            </span>
-
-            <span class="folder-action">
-                Explore career
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-
-        </span>
-
-    </button>
+    </svg>
 
 </div>
 
+
+            <div class="career-sidebar-title">
+                <h3>Career Compass</h3>
+                <p>Choose your path</p>
+            </div>
+
+        </div>
+
+        <!-- DESKTOP NAVIGATION -->
+        <div class="career-folder-nav">
+
+            <button type="button"
+                    class="career-folder folder-analyst active"
+                    data-career="0"
+                    aria-pressed="true"
+                    aria-controls="career-profile-0">
+
+                <i class="fa-solid fa-diagram-project"></i>
+
+                <span class="career-option-text">
+                    <strong>System Analyst</strong>
+                    <small>Analyse & Design</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+            <button type="button"
+                    class="career-folder folder-developer"
+                    data-career="1"
+                    aria-pressed="false"
+                    aria-controls="career-profile-1">
+
+                <i class="fa-solid fa-code"></i>
+
+                <span class="career-option-text">
+                    <strong>Secure Software Developer</strong>
+                    <small>Build & Protect</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+            <button type="button"
+                    class="career-folder folder-analytics"
+                    data-career="2"
+                    aria-pressed="false"
+                    aria-controls="career-profile-2">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <span class="career-option-text">
+                    <strong>Security Analytics Specialist</strong>
+                    <small>Detect & Analyse</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+        <!-- MOBILE NAVIGATION -->
+        <div class="career-mobile-nav">
+
+            <label for="career-select">
+                Select career
+            </label>
+
+            <select id="career-select">
+
+                <option value="0">
+                    System Analyst
+                </option>
+
+                <option value="1">
+                    Secure Software Developer
+                </option>
+
+                <option value="2">
+                    Security Analytics Specialist
+                </option>
+
+            </select>
+
+        </div>
+
+        <p class="career-path-count">
+            Path <span id="career-current">01</span> / 03
+        </p>
+
+    </aside>
 
     <div class="career-list">
 
@@ -670,24 +710,331 @@
                     </a>
                 </div>
 
-            </div>
+            
+            </div><!-- End career-card-content -->
 
         </details>
+
+    </div><!-- End career-list -->
+
+</div><!-- End career-explorer -->
+
+</section>
+
+<!-- MY SELECTED CAREER -->
+
+<section class="selected-career" id="selected-career">
+
+    <p class="selected-career-label">MY CAREER DIRECTION</p>
+
+    <h2 class="section-title">Finding My Direction</h2>
+
+    <p class="section-description">
+        Exploring a career that connects people,
+        technology and secure information systems.
+    </p>
+
+    <div class="hero-divider">
+        <span></span>
+        <i class="fa-solid fa-star"></i>
+        <span></span>
+    </div>
+
+    <div class="selected-career-layout">
+
+        <!-- Career Identity -->
+
+        <aside class="career-identity">
+
+            <div class="career-identity-icon">
+                <i class="fa-solid fa-diagram-project"></i>
+            </div>
+
+            <p class="identity-label">MY CHOSEN CAREER</p>
+
+            <h3>System Analyst</h3>
+
+            <p class="identity-focus">
+                Information Systems &amp; Security
+            </p>
+
+            <p class="identity-description">
+                A career that aligns with my interest in
+                understanding systems, analysing requirements
+                and solving practical problems.
+            </p>
+
+            <div class="identity-tags">
+                <span>System Analysis</span>
+                <span>Problem Solving</span>
+                <span>Network Security</span>
+            </div>
+
+        </aside>
+
+        <!-- Career Rationale -->
+
+        <div class="career-rationale">
+
+            <article class="rationale-card">
+
+                <i class="fa-regular fa-compass"></i>
+
+                <div>
+                    <h3>Why I Chose This Career</h3>
+
+                    <p>
+                        I am drawn to system analysis because
+                        I enjoy understanding how different
+                        components of a system work together.
+                        I find it meaningful to identify problems,
+                        understand user needs and translate them
+                        into practical system requirements.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="rationale-card">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <div>
+                    <h3>My Academic Foundation</h3>
+
+                    <p>
+                        My studies in Software Development have
+                        introduced me to system analysis and design,
+                        programming, database management and
+                        software testing. These experiences have
+                        helped me understand how information systems
+                        are planned, developed and evaluated.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="rationale-card">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+                    <h3>The Role of Network Security</h3>
+
+                    <p>
+                        A System Analyst should consider security
+                        when defining system requirements.
+                        This includes identifying security risks,
+                        documenting access control requirements
+                        and collaborating with security specialists
+                        to protect sensitive information.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="rationale-card">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <div>
+                    <h3>My Career Aspirations</h3>
+
+                    <p>
+                        I aim to develop the technical knowledge,
+                        analytical ability and communication skills
+                        needed to become a competent System Analyst.
+                        I also hope to strengthen my understanding
+                        of security through practical projects
+                        and continuous learning.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
 
     </div>
 
 </section>
 
+    <!-- FUTURE CAREER PROSPECTS -->
 
-    <!-- SELECTED CAREER -->
-    <section class="career-section" id="selected-career">
-        <h2 class="section-title">The Path I Choose</h2>
-    </section>
+<section class="future-career" id="future-prospects">
 
-    <!-- FUTURE PROSPECTS -->
-    <section class="career-section" id="future-prospects">
-        <h2 class="section-title">Looking Ahead</h2>
-    </section>
+    <p class="future-eyebrow">
+        03 · FUTURE CAREER PROSPECTS
+    </p>
+
+    <h2 class="section-title">Looking Ahead</h2>
+
+    <p class="section-description">
+        Understanding the changes shaping my future profession.
+    </p>
+
+    <div class="hero-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <div class="future-grid">
+
+        <!-- ARTIFICIAL INTELLIGENCE -->
+
+        <article class="future-card">
+
+            <div class="future-card-header">
+
+                <div class="future-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <div>
+                    <p class="future-number">DEVELOPMENT 01</p>
+                    <h3>Artificial Intelligence</h3>
+                    <p class="future-subtitle">
+                        Intelligent Automation
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="future-content">
+
+                <h4>What Is Changing?</h4>
+
+                <p>
+                    AI is becoming increasingly relevant
+                    to system development, particularly
+                    in data analysis, process automation
+                    and decision-making.
+                </p>
+
+                <h4>Impact on My Chosen Career</h4>
+
+                <p>
+                    As a future System Analyst, I may use
+                    AI-assisted tools to analyse requirements
+                    and identify patterns. However, human
+                    judgement remains important when assessing
+                    the accuracy, privacy and security of
+                    AI-generated information.
+                </p>
+
+                <h4>Skills to Develop</h4>
+
+                <div class="future-skills">
+                    <span>AI Literacy</span>
+                    <span>Data Analysis</span>
+                    <span>Data Privacy</span>
+                    <span>Risk Assessment</span>
+                </div>
+
+            </div>
+
+            <a class="future-source"
+               href="https://doi.org/10.6028/NIST.AI.100-1"
+               target="_blank"
+               rel="noopener noreferrer">
+                NIST AI Risk Management Framework (2023)
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </article>
+
+        <!-- ZERO TRUST ARCHITECTURE -->
+
+        <article class="future-card">
+
+            <div class="future-card-header">
+
+                <div class="future-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <p class="future-number">DEVELOPMENT 02</p>
+                    <h3>Zero Trust Architecture</h3>
+                    <p class="future-subtitle">
+                        Identity and Access Security
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="future-content">
+
+                <h4>What Is Changing?</h4>
+
+                <p>
+                    Zero Trust Architecture challenges
+                    traditional security models by removing
+                    implicit trust based on network location.
+                    Access is granted according to verified
+                    identities and security policies.
+                </p>
+
+                <h4>Impact on My Chosen Career</h4>
+
+                <p>
+                    This development highlights the importance
+                    of security during requirements analysis.
+                    As a future System Analyst, I need to
+                    understand how authentication, access
+                    restrictions and data protection influence
+                    system design.
+                </p>
+
+                <h4>Skills to Develop</h4>
+
+                <div class="future-skills">
+                    <span>Network Security</span>
+                    <span>Access Control</span>
+                    <span>Identity Management</span>
+                    <span>Security Analysis</span>
+                </div>
+
+            </div>
+
+            <a class="future-source"
+               href="https://doi.org/10.6028/NIST.SP.800-207"
+               target="_blank"
+               rel="noopener noreferrer">
+                NIST Zero Trust Architecture (2020)
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </article>
+
+    </div>
+
+    <!-- PERSONAL PERSPECTIVE -->
+
+    <div class="future-reflection">
+
+        <i class="fa-solid fa-seedling"></i>
+
+        <div>
+
+            <h3>Preparing for What Comes Next</h3>
+
+            <p>
+                These developments remind me that technical
+                knowledge alone is not enough. I want to
+                develop the ability to evaluate new technologies
+                critically, understand their security implications
+                and make informed decisions when designing
+                information systems.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
 
 <!-- =========================
      FOOTER SECTION
@@ -795,8 +1142,6 @@
     </div>
 
 </footer>
-
-</main>
 
 
     <script src="js/script.js"></script>

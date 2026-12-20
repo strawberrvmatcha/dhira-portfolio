@@ -265,16 +265,38 @@ if (creativeSection) {
             type: 'Promotional Poster',
             image: 'academic/spe1.jpg',
             context: 'University Assignment',
+            description: 'Information and Operational',
+            contribution: 'Add your contribution.',
+            tools: 'Canva'
+        },
+
+        {
+            title: 'Information Security',
+            category: 'academic',
+            type: 'Educational Poster',
+            image: 'academic/posterIS.jpg',
+            context: 'University Assignment',
             description: 'INP Printing',
             contribution: 'Add your contribution.',
             tools: 'Canva'
         },
 
         {
-            title: 'Task Chart Network',
+            title: 'Task Chart Network 2',
             category: 'academic',
             type: 'Poster Design',
             image: 'academic/taskchart-network.jpg',
+            context: 'University Assignment',
+            description: 'Task Chart',
+            contribution: 'Add your contribution.',
+            tools: 'Canva'
+        },
+
+        {
+            title: 'Task Chart Network 1',
+            category: 'academic',
+            type: 'Poster Design',
+            image: 'academic/taskchart-network2.jpg',
             context: 'University Assignment',
             description: 'Task Chart',
             contribution: 'Add your contribution.',
@@ -293,14 +315,14 @@ if (creativeSection) {
         },
 
         {
-            title: 'Competition Design',
+            title: 'Akhlak Generasi Z',
             category: 'competition',
-            type: 'Graphic Design',
-            image: 'competition/competition-02.jpg',
-            context: 'Competition Entry',
-            description: 'Add your design concept.',
+            type: 'Poster Design',
+            image: 'competition/posteredakwah.jpg',
+            context: 'Design Competition',
+            description: 'Pertandingan E-Poster Dakwah Digital',
             contribution: 'Add your contribution.',
-            tools: 'Add your design tools.'
+            tools: 'Canva'
         }
 
     ];
@@ -982,12 +1004,67 @@ if (achievementSection) {
         },
 
         {
-            title: 'IBM Course Certificate',
+            title: "Sijil Tinggi Persekolahan Malaysia 2023",
+            category: 'academic',
+            issuer: 'Kolej Tingkatan Enam Shah Alam (KTESA)',
+            date: 'June 2024',
+            role: 'Academic Award',
+            image: 'academic/STPM.jpg',
+            description: 'Recognition of academic achievement.',
+            credential: ''
+        },
+
+        {
+            title: "Malaysian University English Test Session 2 2023",
+            category: 'academic',
+            issuer: 'Kolej Tingkatan Enam Shah Alam (KTESA)',
+            date: 'September 2023',
+            role: 'Academic Award',
+            image: 'academic/MUET.jpg',
+            description: 'Recognition of academic achievement.',
+            credential: ''
+        },
+
+        {
+            title: "Sijil Pelajaran Malaysia 2021",
+            category: 'academic',
+            issuer: 'SMK Seksyen 24(2)',
+            date: 'June 2022',
+            role: 'Academic Award',
+            image: 'academic/SPM.jpg',
+            description: 'Recognition of academic achievement.',
+            credential: ''
+        },
+
+        {
+            title: "Sijil Mata Pelajaran Vokasional 2021",
+            category: 'academic',
+            issuer: 'SMK Seksyen 24(2)',
+            date: 'June 2022',
+            role: 'Academic Award',
+            image: 'academic/SMPV.jpg',
+            description: 'Recognition of academic achievement.',
+            credential: ''
+        },
+
+        {
+            title: 'Coursera Intro to AI',
             category: 'professional',
-            issuer: 'IBM',
+            issuer: 'Cousera',
+            date: 'November 2026',
+            role: 'Course Completion',
+            image: 'professional/CourseraIntrotoAI.jpg',
+            description: 'Add your actual course details.',
+            credential: ''
+        },
+
+        {
+            title: 'Coursera Intro to AI',
+            category: 'professional',
+            issuer: 'Cousera',
             date: '',
             role: 'Course Completion',
-            image: 'professional/ibm-cert-01.jpg',
+            image: 'professional/hello.jpg',
             description: 'Add your actual course details.',
             credential: ''
         },
@@ -1000,6 +1077,17 @@ if (achievementSection) {
             role: 'Economics & Entrepreneurship Executive Committee',
             image: 'leadership/SijilPelantikanPMFIK.jpg',
             description: 'Add your actual responsibilities.',
+            credential: ''
+        },
+
+        {
+            title: 'Certificate of Appreciation | Karnival Kepenggunaan UniSZA 2026',
+            category: 'leadership',
+            issuer: 'SGPS',
+            date: 'October 2026',
+            role: 'Media & Technical Committee Member',
+            image: 'leadership/media_karnival.jpg',
+            description: 'Served as a photographer, designed promotional posters and banners for programmes.',
             credential: ''
         },
 
@@ -1106,10 +1194,32 @@ if (achievementSection) {
             title: 'Pertandingan E-Poster Vet Care',
             category: 'competition',
             issuer: 'Competition Organiser',
-            date: '',
+            date: 'March 2026',
             role: 'Participant',
             image: 'competition/eposter.jpg',
             description: 'The program was organized by Persatuan Mahasiswa Fakulti Perubatan Veterinar (PMVET)',
+            credential: ''
+        },
+
+        {
+            title: 'Pertandingan E-Poster Dakwah Digital',
+            category: 'competition',
+            issuer: 'Competition Organiser',
+            date: 'May 2026',
+            role: 'Participant',
+            image: 'competition/eposterdakwah.jpg',
+            description: 'The program was organized by Program MIMPI',
+            credential: ''
+        },
+
+        {
+            title: 'Kuiz Pahlawan Kemerdekaan Peringkat Daerah PPD Petaling Perdana',
+            category: 'competition',
+            issuer: 'Competition Organiser',
+            date: 'August 2022',
+            role: 'Participant',
+            image: 'competition/kuiz.jpg',
+            description: 'The program was organized by Kementerian Pendidikan Malaysia',
             credential: ''
         },
 

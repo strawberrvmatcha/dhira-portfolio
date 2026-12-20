@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Dhira</title>
+
+
+    <!-- Google Fonts - Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&family=Monsieur+La+Doulaise&family=Mrs+Saint+Delafield&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+
+    <!-- Font Awesome Icons -->
+        <link rel="stylesheet"
+             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body id="top" class="contact-page">
+
+    <!-- Animated Night Sky -->
+    <div class="night-sky" id="night-sky"
+        aria-hidden="true">
+    </div>
+
+<header class="header">
+
+    <a href="index.html" class="logo">Dhira</a>
+
+    
+    <nav class="navbar" aria-label="Main navigation">
+
+    <a href="index.html" class="home-btn" aria-label="Home">
+        <img src="assets/images/profile.jpg"
+             alt="Nadhirah Azian"
+             class="nav-profile">
+    </a>
+
+    <span class="nav-divider"></span>
+
+    <a href="about.html" aria-label="About">
+        <i class="fa-regular fa-user nav-icon"></i>
+        <span class="nav-label">about</span>
+    </a>
+
+    <a href="projects.html" aria-label="Projects">
+        <i class="fa-solid fa-folder-open nav-icon"></i>
+        <span class="nav-label">project</span>
+    </a>
+
+    <a href="career.html" aria-label="Career">
+        <i class="fa-regular fa-compass nav-icon"></i>
+        <span class="nav-label">career</span>
+    </a>
+
+    <a href="skills.html" aria-label="Skills">
+        <i class="fa-solid fa-layer-group nav-icon"></i>
+        <span class="nav-label">skills</span>
+    </a>
+
+    <a href="contact.html"
+       class="nav-active"
+       aria-current="page"
+       aria-label="Contact">
+        <i class="fa-regular fa-envelope nav-icon"></i>
+        <span class="nav-label">contact</span>
+    </a>
+
+</nav>
+
+
+    
+    
+<!-- Celestial Theme Toggle -->
+
+<button class="theme-btn"
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        aria-pressed="false">
+
+    <!-- Sun Icon -->
+
+    <svg class="sun-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <circle cx="30" cy="30" r="12"/>
+
+        <g class="sun-rays">
+            <path d="M30 5V12"/>
+            <path d="M30 48V55"/>
+            <path d="M5 30H12"/>
+            <path d="M48 30H55"/>
+            <path d="M12 12L17 17"/>
+            <path d="M43 43L48 48"/>
+            <path d="M12 48L17 43"/>
+            <path d="M43 17L48 12"/>
+        </g>
+
+    </svg>
+
+    <!-- Moon Icon -->
+
+    <svg class="moon-icon"
+         viewBox="0 0 60 60"
+         aria-hidden="true">
+
+        <path d="M35 8
+                 A22 22 0 1 0 52 40
+                 A24 24 0 0 1 35 8Z"/>
+
+        <path d="M46 7
+                 Q47 14 54 15
+                 Q47 16 46 23
+                 Q45 16 38 15
+                 Q45 14 46 7Z"/>
+
+    </svg>
+
+</button>
+
+
+
+</header>
+
+
+    
+<!-- Main Content -->
+
+<main class="contact-main">
+
+    <section class="contact-section" id="contact-top">
+
+        <div class="contact-heading">
+
+            <h1>Let's Get in Touch</h1>
+
+            <p>
+                Have something in mind? I'd love to hear it.
+            </p>
+
+            <div class="contact-divider">
+                <span></span>
+                <i class="fa-regular fa-heart"></i>
+                <span></span>
+            </div>
+
+        </div>
+
+        <div class="contact-layout">
+
+            <!-- LEFT SIDE -->
+
+            <div class="contact-information">
+
+                <!-- Digital Business Card -->
+
+                <div class="contact-profile-card">
+
+                    <div class="contact-profile-top">
+
+                        <img
+                            src="assets/images/profile.jpg"
+                            alt="Nadhirah Azian"
+                            class="contact-profile-image"
+                        >
+
+                        <div class="contact-profile-name">
+
+                            <h2>Nadhirah Azian</h2>
+
+                            <p>Software Development Student</p>
+
+                            <span>UniSZA, Malaysia</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="contact-introduction">
+                        I'm currently pursuing my degree
+                        in Computer Science and exploring
+                        opportunities in system analysis
+                        and software development.
+                        Feel free to reach out!
+                    </p>
+
+                    <p id="copy-status" role="status"></p>
+                    <div class="contact-details">
+
+                        <div class="contact-detail">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <div>
+                                <span>Email</span>
+
+                                <a href="mailto:nurhafilahnadhirah@gmail.com">
+                                    nurhafilahnadhirah@gmail.com
+                                </a>
+                            </div>
+                            <button type="button" id="copy-email" aria-label="Copy email" title="Copy email"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
+
+                        </div>
+
+                        <div class="contact-detail">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <div>
+                                <span>Based in</span>
+                                <p>Malaysia</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Social Links -->
+
+                <div class="contact-socials">
+
+                    <a href="https://www.linkedin.com/in/nadhirahazian"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-social-link">
+
+                        <i class="fa-brands fa-linkedin"></i>
+
+                        <span>LinkedIn</span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <a href="https://github.com/strawberrvmatcha"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-social-link">
+
+                        <i class="fa-brands fa-github"></i>
+
+                        <span>GitHub</span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+                <!-- Resume -->
+
+                <div class="contact-resume">
+
+                    <i class="fa-regular fa-file-pdf"></i>
+
+                    <div class="contact-resume-text">
+                        <h3>My Resume</h3>
+                        <p>View or download PDF.</p>
+                    </div>
+
+                    <div class="contact-resume-actions">
+
+                        <a href="assets/documents/nadhirah-resume.pdf"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="View resume">
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </a>
+
+                        <a href="assets/documents/nadhirah-resume.pdf"
+                           download="Nadhirah-Azian-Resume.pdf"
+                           aria-label="Download resume">
+
+                            <i class="fa-solid fa-download"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE: DIGITAL LETTER -->
+
+            <div class="contact-letter">
+
+                <div class="letter-heading">
+
+                    <div>
+
+                        <h2>Drop me a note</h2>
+
+                        <p>I'd love to hear from you.</p>
+
+                    </div>
+
+                    <div class="letter-stamp"
+                         aria-hidden="true">
+
+                        <div class="stamp-inner">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                            <span>FROM DHIRA</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <form id="contact-form" method="post" data-endpoint="">
+
+                    <div class="contact-form-row">
+
+                        <div class="contact-field">
+
+                            <label for="contact-name">
+                                Your name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="contact-name"
+                                name="name"
+                                placeholder="Name"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="contact-field">
+
+                            <label for="contact-email">
+                                Your email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="contact-email"
+                                name="email"
+                                placeholder="Email address"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="contact-subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-subject"
+                            name="subject"
+                            placeholder="What's on your mind?"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="contact-message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="contact-message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            maxlength="2000"
+                            required
+                        ></textarea>
+
+                        <span id="message-counter">
+                            0 / 2000
+                        </span>
+
+                    </div>
+
+                    <button type="submit"
+                            class="contact-submit">
+
+                        <span>Send Message</span>
+
+                        <i class="fa-regular fa-paper-plane"></i>
+
+                    </button>
+
+                    <p id="contact-status"
+                       role="status"
+                       aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <!-- Footer Copyright -->
+
+    <footer class="contact-footer">
+    <p>© 2026 Nadhirah Azian. All rights reserved.</p>
+    <p>Designed & developed by Dhira ♡</p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/contact.js" defer></script>
+    
+
+</body>
+</html>
+
